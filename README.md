@@ -28,7 +28,7 @@ A robust, C-based console application designed to streamline hotel operations, i
 ### 4. Search & Reporting
 * **Advanced Query:** Search for reservations by Customer Name, Room Number, or Room Status.
 * **Daily Reports:** Generates a list of all customers checked in on a specific date.
-* **Sorting:** Displays reservation data sorted by date (Bonus Feature).
+* **Sorting:** Displays reservation data sorted by date.
 
 ## Data Structure
 The system relies on three core files for data persistence:
